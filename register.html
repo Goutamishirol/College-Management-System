@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for college events">
+    <title>Register - College Event Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🎓 College Events</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="register.html">Register</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Event Registration</h2>
+
+            <form id="registerForm">
+                <input type="text" id="name" placeholder="Your Full Name" required>
+                <input type="email" id="email" placeholder="Your Email Address" required>
+                
+                <select id="event" required>
+                    <option value="">Select an Event</option>
+                    <option value="Hackathon 2026">Hackathon 2026</option>
+                    <option value="Cultural Fest">Cultural Fest</option>
+                    <option value="Tech Talk">Tech Talk</option>
+                </select>
+
+                <button type="submit">Register Now</button>
+                <p id="message"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
